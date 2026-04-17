@@ -31,4 +31,4 @@ To run the unit tests and the UI tests you can use the command `make test`.
 
 Contributing
 ------------
-You can make a fork of the repo and start helping out. Follow the [How to use?](#-How-to-use-?) instructions to start the application.
+You can make a fork of the repo and start helping out. Follow the [How to use?](#how-to-use) instructions to start the application.
